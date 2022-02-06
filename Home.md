@@ -37,5 +37,3 @@ strategy_number or password_length do not fall in the ranges [1,6] and
 [8,128] respectively.
 
 The get_doc() function returns this whole docstring, if wanted.
-
-Created by Praveen K. Contact: hartbrkrlegacy@gmail.com
